@@ -134,3 +134,21 @@ nav a:hover {
     padding: 15px 12px;
   }
 }
+/* SPEAKING — larger London photo */
+.speaking-section .speaking-grid {
+  grid-template-columns: 0.75fr 1.25fr !important;
+  gap: 5% !important;
+}
+
+.speaking-section .speaking-photo {
+  width: 100%;
+  min-width: 0;
+}
+
+.speaking-section .speaking-photo img {
+  width: 100% !important;
+  aspect-ratio: 1.15 !important;
+  height: auto !important;
+  object-fit: cover;
+  object-position: center;
+}
