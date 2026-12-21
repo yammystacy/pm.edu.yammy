@@ -398,3 +398,9 @@ nav a:hover {
     cursor: pointer;
   }
 }
+/* TABLET & MOBILE — HIDE ARROWS IN BUTTONS */
+@media (max-width: 850px) {
+  .button span {
+    display: none !important;
+  }
+}
