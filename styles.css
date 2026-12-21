@@ -411,11 +411,12 @@ nav a:hover {
     visibility: hidden !important;
   }
 }
-/* MOBILE — HIDE ARROWS IN ACTION BUTTONS */
-@media screen and (max-width: 767px) {
-  .hero-buttons .button > span,
-  .course-section .button > span,
-  .speaking-section .button > span {
+/* MOBILE — HIDE ARROWS IN THREE ACTION BUTTONS */
+@media screen and (max-width: 1024px) {
+  a.button[data-i18n="heroCourse"] > span,
+  a.button[data-i18n="heroSpeaking"] > span,
+  a.button[data-i18n="speakingCta"] > span {
     display: none !important;
+    visibility: hidden !important;
   }
 }
