@@ -333,3 +333,31 @@ nav a:hover {
     object-position: center !important;
   }
 }
+@media screen and (max-width: 600px) {
+  .about-section .about-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .about-section .about-image-wrap {
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    margin: 0 auto !important;
+  }
+
+  .about-section .about-image-wrap img {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    object-fit: fill !important;
+    object-position: center !important;
+  }
+}
