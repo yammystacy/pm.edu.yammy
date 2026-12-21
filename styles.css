@@ -240,59 +240,63 @@ nav a:hover {
     font-size: 14px !important;
   }
 }
-/* TOOLS & APPROACHES — red brand blocks */
+/* TOOLS & APPROACHES — desktop and responsive layout */
 
-.tools-line {
+.course-inner .tools-line {
   display: grid !important;
   grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
-  gap: 12px !important;
-  width: 100%;
-  margin-top: 45px;
-  padding-top: 25px;
-  border-top: 1px solid #454545;
+  align-items: stretch !important;
+  gap: 14px !important;
+  width: 100% !important;
+  margin-top: 45px !important;
+  padding-top: 25px !important;
+  border-top: 1px solid #444;
 }
 
-.tools-line span {
-  grid-column: 1 / -1;
-  color: var(--muted);
-  font-size: 11px;
-  font-weight: 700;
+.course-inner .tools-line span {
+  display: block !important;
+  grid-column: 1 / -1 !important;
+  width: 100% !important;
+  margin: 0 0 5px !important;
+  color: #aaa !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
   letter-spacing: .16em;
-  margin-bottom: 5px;
 }
 
-.tools-line b {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 85px;
-  padding: 18px 12px;
-  box-sizing: border-box;
-  background: var(--red);
-  color: #fff;
-  font-size: 18px;
-  font-weight: 700;
-  text-align: center;
+.course-inner .tools-line b {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  min-height: 90px !important;
+  padding: 18px 10px !important;
+  background: var(--red) !important;
+  border: 0 !important;
   border-radius: 3px;
+  color: #fff !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  text-align: center;
 }
 
 /* Tablet */
 @media (max-width: 850px) {
-  .tools-line {
+  .course-inner .tools-line {
     grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
   }
 }
 
 /* Mobile */
 @media (max-width: 600px) {
-  .tools-line {
+  .course-inner .tools-line {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 10px !important;
-    margin-top: 35px;
+    margin-top: 35px !important;
   }
 
-  .tools-line b {
-    min-height: 70px;
-    font-size: 16px;
+  .course-inner .tools-line b {
+    min-height: 70px !important;
+    font-size: 16px !important;
   }
 }
