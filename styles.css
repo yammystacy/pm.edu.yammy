@@ -408,3 +408,9 @@ nav a:hover {
     visibility: hidden !important;
   }
 }
+/* ABOUT LINK — HIDE ARROW ON TABLET AND MOBILE */
+@media screen and (max-width: 850px) {
+  .about-section .underlink .underlink-arrow {
+    display: none !important;
+  }
+}
