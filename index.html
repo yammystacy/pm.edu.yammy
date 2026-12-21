@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anastasiia Yamkova — Project Management educator, speaker and lecturer for IT teams.">
+  <meta name="theme-color" content="#f6f5f2">
+  <title>Anastasiia Yamkova — Project Management & Speaking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="Anastasiia Yamkova home">AY<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#program" data-i18n="navCourse">Course</a>
+      <a href="#speaking" data-i18n="navSpeaking">Speaking</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="top-actions">
+      <button class="text-btn" id="langToggle" aria-label="Switch language">UA</button>
+      <button class="theme-btn" id="themeToggle" aria-label="Toggle light and dark mode"><span class="theme-icon">☾</span></button>
+      <a class="nav-cta" href="#contact" data-i18n="navInvite">Invite me</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-photo" role="img" aria-label="Portrait of Anastasiia Yamkova"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span><span data-i18n="heroEyebrow">PROJECT MANAGEMENT · EDUCATION · SPEAKING</span></p>
+        <h1>Anastasiia<br><em>Yamkova</em></h1>
+        <p class="hero-lead" data-i18n="heroLead">I make project management practical — for people, teams and technology businesses.</p>
+        <div class="hero-buttons">
+          <a class="button button-red" href="#program" data-i18n="heroCourse">Explore the course <span>↗</span></a>
+          <a class="button button-ghost" href="#speaking" data-i18n="heroSpeaking">Book a lecture <span>↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span data-i18n="heroNote">Practical knowledge. Clear processes. Stronger teams.</span></div>
+      </div>
+      <div class="hero-index">01 / 03</div>
+    </section>
+
+    <section class="intro-strip">
+      <p data-i18n="strip">TURNING COMPLEX PROJECTS INTO CLEAR, MANAGEABLE WORK</p>
+      <span>✳</span>
+      <p>PROJECT MANAGEMENT IN PRACTICE</p>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-kicker"><span>01</span><span data-i18n="aboutKicker">A LITTLE ABOUT ME</span></div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <h2 data-i18n="aboutTitle">People first.<br><em>Projects with purpose.</em></h2>
+          <p class="large-copy" data-i18n="aboutLead">I’m Anastasiia — a Project Management educator and speaker focused on making management knowledge useful in real work.</p>
+          <p data-i18n="aboutBody">My approach connects frameworks and tools with the everyday challenges of IT projects: communication, planning, scope, people, risks and delivery. I create learning experiences that help turn theory into confident action.</p>
+          <a class="underlink" href="#contact" data-i18n="aboutLink">Let’s work together <span>↗</span></a>
+        </div>
+        <div class="about-image-wrap">
+          <img src="assets/about-workspace.webp" alt="Anastasiia in a modern professional space">
+          <div class="image-caption"><span>ANASTASIIA YAMKOVA</span><span data-i18n="imageCaption">PROJECT MANAGEMENT · SPEAKING</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="course-section" id="program">
+      <div class="section course-inner">
+        <div class="section-kicker light"><span>02</span><span data-i18n="courseKicker">LEARN BY DOING</span></div>
+        <div class="course-heading">
+          <div><p class="eyebrow red-eyebrow" data-i18n="courseLabel">ONLINE COURSE · BASIC LEVEL</p><h2>Project Management<br><em>in Practice</em></h2></div>
+          <p class="course-summary" data-i18n="courseSummary">A structured, hands-on introduction to managing IT projects — from the first idea to a confident final presentation.</p>
+        </div>
+        <div class="course-stats">
+          <div><strong>3</strong><span data-i18n="months">months</span></div>
+          <div><strong>23</strong><span data-i18n="lessons">lessons</span></div>
+          <div><strong>2×</strong><span data-i18n="weekly">per week</span></div>
+          <div><strong>100%</strong><span data-i18n="online">online</span></div>
+        </div>
+        <div class="learn-block">
+          <h3 data-i18n="learnTitle">What You Will Learn</h3>
+          <div class="learn-grid">
+            <div><b>01</b><span data-i18n="learn1">Plan and structure IT projects</span></div>
+            <div><b>02</b><span data-i18n="learn2">Work with scope, time, budget and risks</span></div>
+            <div><b>03</b><span data-i18n="learn3">Lead teams and stakeholder communication</span></div>
+            <div><b>04</b><span data-i18n="learn4">Apply Agile, Scrum, Kanban and Waterfall</span></div>
+            <div><b>05</b><span data-i18n="learn5">Use Jira and Confluence in practice</span></div>
+            <div><b>06</b><span data-i18n="learn6">Explore practical AI use for project managers</span></div>
+          </div>
+        </div>
+        <div class="program-head"><h3 data-i18n="programTitle">Course programme</h3><span data-i18n="programHint">Open a lesson to see its focus</span></div>
+        <div class="lesson-list" id="lessonList"></div>
+        <p class="final-project" data-i18n="finalProject"><strong>Final session:</strong> individual project work and student presentation.</p>
+        <div class="tools-line"><span data-i18n="toolsLabel">TOOLS & APPROACHES</span><b>Jira</b><b>Confluence</b><b>Kanban</b><b>Waterfall</b><b>Scrum</b></div>
+      </div>
+    </section>
+
+    <section class="section speaking-section" id="speaking">
+      <div class="section-kicker"><span>03</span><span data-i18n="speakingKicker">FOR IT COMPANIES & TEAMS</span></div>
+      <div class="speaking-grid">
+        <div>
+          <p class="eyebrow red-eyebrow" data-i18n="speakingLabel">TALKS · WORKSHOPS · GUEST LECTURES</p>
+          <h2 data-i18n="speakingTitle">Let’s make your<br><em>next event matter.</em></h2>
+          <p class="large-copy" data-i18n="speakingLead">I deliver tailored lectures for IT companies on management, AI and the practices shaping modern teams.</p>
+          <p data-i18n="speakingBody">The format and topics are adapted to your audience, business context and current challenges — from a focused one-day session to a guest lecture.</p>
+          <a class="button button-red" href="#contact" data-i18n="speakingCta">Discuss a lecture <span>↗</span></a>
+        </div>
+        <div class="speaking-photo">
+          <img src="assets/london-event.webp" alt="Anastasiia with colleagues at a professional event in London">
+          <span data-i18n="photoNote">CONNECTIONS · IDEAS · EXPERIENCE</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section contact-inner">
+        <div class="section-kicker light"><span>04</span><span data-i18n="contactKicker">GET IN TOUCH</span></div>
+        <div class="contact-main"><h2 data-i18n="contactTitle">Have a project<br>or an idea in mind<span>?</span></h2><p data-i18n="contactLead">Tell me what you’re working on. Let’s find the right format to learn, share and move forward.</p></div>
+        <div class="contact-links">
+          <a href="mailto:yammy.stacy@gmail.com"><span>Email</span><b>yammy.stacy@gmail.com ↗</b></a>
+          <a href="https://t.me/syamkova" target="_blank" rel="noreferrer"><span>Telegram</span><b>@syamkova ↗</b></a>
+          <a href="https://www.linkedin.com/in/staceyyamkova/" target="_blank" rel="noreferrer"><span>LinkedIn</span><b>Connect ↗</b></a>
+          <a href="https://youtube.com/@yammystacey" target="_blank" rel="noreferrer"><span>YouTube</span><b>Watch ↗</b></a>
+          <a href="https://yammystacy.github.io/" target="_blank" rel="noreferrer"><span>GitHub</span><b>Explore ↗</b></a>
+        </div>
+        <footer><a class="wordmark footer-mark" href="#top">AY<span>.</span></a><span>© <span id="year"></span> ANASTASIIA YAMKOVA</span><a href="#top" data-i18n="backTop">BACK TO TOP ↑</a></footer>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
