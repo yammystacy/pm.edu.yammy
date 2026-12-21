@@ -152,11 +152,13 @@ nav a:hover {
   object-fit: cover;
   object-position: center;
 }
-/* CONTACTS — red action cards */
+/* CONTACTS — larger and more readable cards */
+
 .contact-section .contact-links {
+  display: grid !important;
   grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
-  gap: 12px !important;
-  margin-top: 65px !important;
+  gap: 10px !important;
+  margin-top: 60px !important;
   border-top: 1px solid #454545;
   padding-top: 28px;
 }
@@ -165,10 +167,12 @@ nav a:hover {
   display: flex !important;
   flex-direction: column;
   justify-content: space-between;
-  gap: 24px;
+  align-items: flex-start;
+  gap: 22px;
   min-width: 0;
-  min-height: 115px;
-  padding: 18px 14px;
+  min-height: 135px;
+  padding: 20px 14px;
+  box-sizing: border-box;
   background: var(--red);
   border: 1px solid var(--red);
   border-radius: 3px;
@@ -183,23 +187,30 @@ nav a:hover {
 }
 
 .contact-section .contact-links a span {
-  color: rgba(255,255,255,.8) !important;
-  font-size: 11px;
+  color: rgba(255,255,255,.85) !important;
+  font-size: 13px !important;
+  font-weight: 600;
   letter-spacing: .08em;
+  text-transform: uppercase;
 }
 
 .contact-section .contact-links a b {
+  display: block;
   color: #fff !important;
-  font-size: 13px;
+  font-size: 15px !important;
+  line-height: 1.4;
   font-weight: 700;
   overflow-wrap: anywhere;
 }
+
+/* Tablet */
 @media (max-width: 850px) {
   .contact-section .contact-links {
     grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
   }
 }
 
+/* Mobile */
 @media (max-width: 600px) {
   .speaking-section .speaking-grid {
     grid-template-columns: 1fr !important;
@@ -217,7 +228,15 @@ nav a:hover {
   }
 
   .contact-section .contact-links a {
-    min-height: 100px;
-    padding: 15px 12px;
+    min-height: 120px;
+    padding: 16px 12px;
+  }
+
+  .contact-section .contact-links a span {
+    font-size: 12px !important;
+  }
+
+  .contact-section .contact-links a b {
+    font-size: 14px !important;
   }
 }
