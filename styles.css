@@ -376,3 +376,25 @@ nav a:hover {
     object-position: center !important;
   }
 }
+/* MOBILE — FIX HEADER BUTTON INTERACTION */
+@media (max-width: 850px) {
+  .topbar {
+    position: relative !important;
+    z-index: 1000 !important;
+  }
+
+  .top-actions {
+    position: relative !important;
+    z-index: 1001 !important;
+    pointer-events: auto !important;
+  }
+
+  .top-actions button,
+  .top-actions a {
+    position: relative !important;
+    z-index: 1002 !important;
+    pointer-events: auto !important;
+    touch-action: manipulation;
+    cursor: pointer;
+  }
+}
