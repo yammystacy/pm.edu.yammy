@@ -301,16 +301,6 @@ nav a:hover {
     font-size: 16px !important;
   }
 }
-/* MOBILE FIX — SHOW FULL ABOUT PORTRAIT */
-@media screen and (max-width: 600px) {
-  .about-image-wrap {
-    width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
-    margin: 0 auto !important;
-    overflow: visible !important;
-  }
-
   .about-image-wrap img {
     display: block !important;
     width: 100% !important;
@@ -321,13 +311,6 @@ nav a:hover {
     object-position: center !important;
   }
 }
-@media screen and (max-width: 600px) {
-  .about-section .about-grid {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: stretch !important;
-  }
-
   .about-section .about-image-wrap {
     display: block !important;
     position: relative !important;
@@ -364,5 +347,32 @@ nav a:hover {
     object-position: center center !important;
     clip-path: none !important;
     transform: none !important;
+  }
+}
+/* ABOUT PORTRAIT — MOBILE */
+@media (max-width: 600px) {
+  .about-section .about-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .about-section .about-image-wrap {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    overflow: visible !important;
+    margin: 0 !important;
+  }
+
+  .about-section .about-image-wrap img {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    object-position: center !important;
   }
 }
