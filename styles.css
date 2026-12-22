@@ -419,3 +419,12 @@ nav a:hover {
     visibility: hidden !important;
   }
 }
+/* HIDE ACTION ARROWS ON TOUCH DEVICES */
+@media (hover: none) and (pointer: coarse) {
+  a.button[data-i18n="heroCourse"] > span,
+  a.button[data-i18n="heroSpeaking"] > span,
+  a.button[data-i18n="speakingCta"] > span,
+  .about-section a.underlink > .underlink-arrow {
+    display: none !important;
+  }
+}
