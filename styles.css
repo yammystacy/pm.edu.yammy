@@ -398,24 +398,25 @@ nav a:hover {
     cursor: pointer;
   }
 }
-/* ABOUT LINK — HIDE ARROW ON TABLET AND MOBILE */
-@media screen and (max-width: 850px) {
-  .about-section .underlink .underlink-arrow {
-    display: none !important;
-  }
-}
-/* ABOUT LINK — HIDE ARROW ON TABLET AND MOBILE */
+/* HIDE ACTION ARROWS ON TABLETS AND MOBILE */
+
+/* Standard tablet and mobile widths */
 @media screen and (max-width: 1366px) {
+  a.button[data-i18n="heroCourse"] > span,
+  a.button[data-i18n="heroSpeaking"] > span,
+  a.button[data-i18n="speakingCta"] > span,
   .about-section a.underlink > .underlink-arrow {
     display: none !important;
     visibility: hidden !important;
   }
 }
-/* MOBILE — HIDE ARROWS IN THREE ACTION BUTTONS */
-@media screen and (max-width: 1366px) {
+
+/* Tablets in landscape orientation */
+@media screen and (hover: none) and (pointer: coarse) and (orientation: landscape) {
   a.button[data-i18n="heroCourse"] > span,
   a.button[data-i18n="heroSpeaking"] > span,
-  a.button[data-i18n="speakingCta"] > span {
+  a.button[data-i18n="speakingCta"] > span,
+  .about-section a.underlink > .underlink-arrow {
     display: none !important;
     visibility: hidden !important;
   }
