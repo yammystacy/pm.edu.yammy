@@ -79,5 +79,6 @@ function setLanguage(lang){
 document.getElementById("langToggle").addEventListener("click",()=>setLanguage(document.documentElement.lang==="en"?"ua":"en"));
 document.getElementById("themeToggle").addEventListener("click",()=>{document.body.classList.toggle("dark");document.querySelector(".theme-icon").textContent=document.body.classList.contains("dark")?"☀":"☾";localStorage.setItem("ay-theme",document.body.classList.contains("dark")?"dark":"light")});
 if(localStorage.getItem("ay-theme")==="dark"){document.body.classList.add("dark");document.querySelector(".theme-icon").textContent="☀"}
-document.getElementById("year").textContent=new Date().getFullYear();
+const yearElement = document.getElementById("year");
+if (yearElement) yearElement.textContent = new Date().getFullYear();
 renderLessons();
