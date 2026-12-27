@@ -450,3 +450,12 @@ body,button,input{font-family:Manrope,sans-serif}
 .wordmark span{color:var(--ink)!important}
 .lesson-list,.lesson-list .lesson:last-child{border-bottom:0!important}
 .course-inner .tools-line{border-top:0!important}
+
+.wordmark{color:var(--ink)!important}
+.wordmark span{color:var(--red)!important}
+.course-inner .course-stats{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:14px!important;border:0!important;padding:0!important}
+.course-inner .course-stats>div{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:90px;margin:0!important;padding:14px 10px!important;border:0!important;border-radius:3px;background:var(--red);color:#fff;text-align:center}
+.course-inner .course-stats>div strong,.course-inner .course-stats>div span{margin:0!important;color:#fff!important;font-weight:700;line-height:1.3}
+.course-inner .course-stats>div strong{font-size:27px!important}
+.course-inner .course-stats>div span{font-size:16px!important}
+@media(max-width:850px){.course-inner .course-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}}
