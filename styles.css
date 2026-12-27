@@ -435,3 +435,7 @@ nav a:hover {
     display: none !important;
   }
 }
+
+/* About is the opening screen */
+.about-section{padding-top:56px!important}
+@media(max-width:600px){.about-section{padding-top:32px!important}}
