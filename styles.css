@@ -439,3 +439,8 @@ nav a:hover {
 /* About is the opening screen */
 .about-section{padding-top:56px!important}
 @media(max-width:600px){.about-section{padding-top:32px!important}}
+
+.course-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.wordmark{white-space:nowrap;font-size:20px!important}
+@media(max-width:850px){nav{gap:10px}}
+@media(max-width:420px){.wordmark{font-size:15px!important}.top-actions{gap:6px}.nav-cta{padding:9px 8px!important;font-size:9px!important}}

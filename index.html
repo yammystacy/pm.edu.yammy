@@ -13,7 +13,7 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="wordmark" href="#top" aria-label="Anastasiia Yamkova home">AY<span>.</span></a>
+    <a class="wordmark" href="#top" aria-label="Stacey Knows PM — home">Stacey Knows PM<span>.</span></a>
     <nav aria-label="Main navigation">
       <a href="#about" data-i18n="navAbout">Про мене</a>
       <a href="#program" data-i18n="navCourse">Курс</a>
@@ -29,16 +29,16 @@
 
   <main id="top">
     <section class="section about-section" id="about">
-      <div class="section-kicker"><span>01</span><span data-i18n="aboutKicker">ТРОХИ ПРО МЕНЕ</span></div>
+      <div class="section-kicker"><span>01</span><span data-i18n="aboutKicker">МОЇ КУРСИ</span></div>
       <div class="about-grid">
         <div class="about-copy">
           <h2 data-i18n="aboutTitle">Спочатку люди.<br><em>Проєкти з метою.</em></h2>
           <p class="large-copy" data-i18n="aboutLead">Я Анастасія — викладачка Project Management і спікерка. Мій фокус — практичне застосування управлінських знань у реальній роботі.</p>
           <p data-i18n="aboutBody">Я поєдную фреймворки та інструменти з повсякденними викликами IT-проєктів: комунікацією, плануванням, обсягом робіт, командою, ризиками та delivery. Створюю навчальний досвід, який допомагає перетворювати теорію на впевнені дії.</p>
-          <a class="underlink" href="#contact">
-  <span data-i18n="aboutLink">Працюймо разом</span>
-  <span class="underlink-arrow" aria-hidden="true">↗</span>
-</a>
+          <div class="course-buttons">
+            <a class="button button-red" href="#contact" data-i18n="buyCourse">Придбати відео-курс <span>↗</span></a>
+            <a class="button button-red" href="#contact" data-i18n="buyLesson">Придбати окрему лекцію <span>↗</span></a>
+          </div>
         </div>
         <div class="about-image-wrap">
           <img src="portrait-hero.webp" alt="Портрет Анастасії Ямкової">
@@ -57,14 +57,14 @@
       <div class="section course-inner">
         <div class="section-kicker light"><span>02</span><span data-i18n="courseKicker">НАВЧАННЯ ЧЕРЕЗ ПРАКТИКУ</span></div>
         <div class="course-heading">
-          <div><p class="eyebrow red-eyebrow" data-i18n="courseLabel">ОНЛАЙН-КУРС · БАЗОВИЙ РІВЕНЬ</p><h2 data-i18n="courseTitle">Project Management<br><em>на практиці</em></h2></div>
-          <p class="course-summary" data-i18n="courseSummary">Структурований практичний вступ до управління IT-проєктами — від першої ідеї до впевненої фінальної презентації.</p>
+          <div><p class="eyebrow red-eyebrow" data-i18n="courseLabel">ВІДЕО-КУРС · БАЗОВИЙ РІВЕНЬ</p><h2 data-i18n="courseTitle">Project Management<br><em>на практиці</em></h2></div>
+          <p class="course-summary" data-i18n="courseSummary">Структурований практичний відео-курс з управління IT-проєктами: 22 заняття з доступом назавжди. Також курс можна пройти індивідуально з викладачем.</p>
         </div>
         <div class="course-stats">
-          <div><strong>3</strong><span data-i18n="months">місяці</span></div>
-          <div><strong>23</strong><span data-i18n="lessons">занять</span></div>
-          <div><strong>2×</strong><span data-i18n="weekly">на тиждень</span></div>
-          <div><strong>100%</strong><span data-i18n="online">онлайн</span></div>
+          <div><strong>▶</strong><span data-i18n="statVideo">відео формат</span></div>
+          <div><strong>22</strong><span data-i18n="lessons">заняття</span></div>
+          <div><strong>∞</strong><span data-i18n="statAccess">доступ назавжди</span></div>
+          <div><strong>1:1</strong><span data-i18n="statMentor">можна пройти з викладачем індивідуально</span></div>
         </div>
         <div class="learn-block">
           <h3 data-i18n="learnTitle">Чого ти навчишся</h3>
@@ -79,7 +79,6 @@
         </div>
         <div class="program-head"><h3 data-i18n="programTitle">Програма курсу</h3><span data-i18n="programHint">Відкрий заняття, щоб побачити тему</span></div>
         <div class="lesson-list" id="lessonList"></div>
-        <p class="final-project" data-i18n="finalProject"><strong>Фінальне заняття:</strong> індивідуальна робота над проєктом та його презентація студентом.</p>
         <div class="tools-line"><span data-i18n="toolsLabel">ІНСТРУМЕНТИ ТА ПІДХОДИ</span><b>Jira</b><b>Confluence</b><b>Kanban</b><b>Waterfall</b><b>Scrum</b></div>
       </div>
     </section>
@@ -96,7 +95,6 @@
         </div>
         <div class="speaking-photo">
           <img src="london-event.webp" alt="Анастасія на події в Лондоні">
-          <span data-i18n="photoNote">ЗВ’ЯЗКИ · ІДЕЇ · ДОСВІД</span>
         </div>
       </div>
     </section>
