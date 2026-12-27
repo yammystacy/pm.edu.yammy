@@ -459,3 +459,10 @@ body,button,input{font-family:Manrope,sans-serif}
 .course-inner .course-stats>div strong{font-size:27px!important}
 .course-inner .course-stats>div span{font-size:16px!important}
 @media(max-width:850px){.course-inner .course-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}}
+
+.wordmark{display:inline-flex;align-items:center}
+.logo-mark{height:38px;width:auto;margin-right:10px}
+@media(max-width:420px){.logo-mark{height:26px;margin-right:5px}}
+.certificate{margin:48px auto;max-width:720px;text-align:center}
+.certificate p{font-size:18px;font-weight:700;line-height:1.5;margin-bottom:24px}
+.certificate img{display:block;width:100%;height:auto;border-radius:3px}
