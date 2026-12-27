@@ -466,3 +466,21 @@ body,button,input{font-family:Manrope,sans-serif}
 .certificate{margin:48px auto;max-width:720px;text-align:center}
 .certificate p{font-size:18px;font-weight:700;line-height:1.5;margin-bottom:24px}
 .certificate img{display:block;width:100%;height:auto;border-radius:3px}
+
+/* header links as red buttons */
+header nav{gap:8px!important;margin-left:0!important}
+header nav a{background:var(--red);color:#fff!important;padding:10px 14px;border-radius:3px;font-size:12px;font-weight:700;white-space:nowrap}
+header nav a::after{display:none!important}
+header nav a:hover{filter:brightness(.88)}
+@media(max-width:1000px){header nav{gap:5px!important}header nav a{padding:8px;font-size:11px}}
+@media(max-width:1050px){header nav{display:none}}
+/* arrows on buttons outside the header */
+main .button span{display:none}
+main .button::after{content:"";width:18px;height:18px;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h16M14 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h16M14 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .2s}
+main .button:hover::after{transform:translateX(5px)}
+/* theme switch */
+.theme-icon{display:block;width:20px;height:20px;font-size:0;background:var(--ink);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='black' stroke-width='2'/%3E%3Cpath d='M12 3a9 9 0 0 1 0 18z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='black' stroke-width='2'/%3E%3Cpath d='M12 3a9 9 0 0 1 0 18z'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .3s}
+body.dark .theme-icon{transform:rotate(180deg)}
+.topbar{padding-left:10%!important;padding-right:10%!important}
+@media(max-width:850px){.topbar{padding-left:7%!important;padding-right:7%!important}}
+@media(max-width:600px){.topbar{padding-left:7%!important;padding-right:7%!important}}
