@@ -404,9 +404,4 @@ body.dark .theme-icon{transform:rotate(180deg)}
 .contact-icons a:hover{background:#bd2923}
 .contact-icons a:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .contact-icons svg{width:26px;height:26px;fill:currentColor}
-@media(max-width:600px){.contact-icons{gap:10px;margin-top:45px}.contact-icons a{width:52px;height:52px}.about-copy h2{font-size:clamp(34px,11vw,48px)}}
-
-/* ABOUT headline: always two lines, size follows the column width */
-.about-copy{container-type:inline-size;min-width:0}
-.about-section .about-copy h2{white-space:nowrap;font-size:min(68px,9cqi)}
-html:lang(en) .about-section .about-copy h2{font-size:min(68px,7.6cqi)}
+@media(max-width:600px){.contact-icons{gap:10px;margin-top:45px}.contact-icons a{width:52px;height:52px}}
