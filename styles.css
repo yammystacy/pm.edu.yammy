@@ -424,7 +424,6 @@ body.dark .theme-icon{transform:rotate(180deg)}
 @media(prefers-reduced-motion:reduce){.logo-track{animation:none;width:auto}.logo-group{flex-wrap:wrap;justify-content:center;width:100%;padding:0 7%}.logo-group li[aria-hidden],.logo-group[class]+.logo-group{display:none}}
 .logo-group li.hillel-logo{background:#4762ef}
 .logo-group li.projector-logo{background:#3548fe}
-.experience-head h2{text-transform:uppercase;letter-spacing:-.03em}
 
 /* TYPOGRAPHY: one scale for the whole page */
 .about-section .about-copy h2,.speaking-section h2,.experience-section .experience-head h2{font-size:clamp(43px,5vw,68px)!important;line-height:1.06;letter-spacing:-.05em!important}
