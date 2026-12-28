@@ -406,7 +406,7 @@ body.dark .theme-icon{transform:rotate(180deg)}
 .contact-icons svg{width:26px;height:26px;fill:currentColor}
 @media(max-width:600px){.contact-icons{gap:10px;margin-top:45px}.contact-icons a{width:52px;height:52px}}
 
-/* SPEAKING EXPERIENCE: logos moving left to right */
+/* SPEAKING EXPERIENCE: logos moving right to left */
 .experience-section{padding:0 0 100px}
 .experience-head{padding:0 10%;margin-bottom:42px}
 .experience-head h2{font-size:clamp(34px,4vw,54px);line-height:1.1;margin-bottom:14px}
@@ -419,7 +419,7 @@ body.dark .theme-icon{transform:rotate(180deg)}
 .logo-group li.dark-logo{background:#000}
 .logo-group img{display:block;width:100%;height:100%;object-fit:contain;min-height:0;min-width:0}
 .logo-group li{grid-template:minmax(0,1fr)/minmax(0,1fr)}
-@keyframes logo-slide{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes logo-slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(max-width:600px){.experience-section{padding-bottom:70px}.experience-head{padding:0 7%;margin-bottom:28px}.experience-head p{font-size:15px}.logo-group{gap:12px;padding-right:12px}.logo-group li{width:170px;height:104px;padding:14px 16px}}
 @media(prefers-reduced-motion:reduce){.logo-track{animation:none;width:auto}.logo-group{flex-wrap:wrap;justify-content:center;width:100%;padding:0 7%}.logo-group li[aria-hidden],.logo-group[class]+.logo-group{display:none}}
 .logo-group li.hillel-logo{background:#4762ef}
